@@ -1,16 +1,14 @@
-## Hi there 👋
+## Simon Mukooza
 
-<!--
-**mukoozasimon-creator/mukoozasimon-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Operations Program Manager | Logistics and Supply Chain Operations** | Atlanta area
 
-Here are some ideas to get you started:
+I run operations programs other people can keep running, and I build the tools that run them, with a human check on every output.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Supervised 33 loaders at Dubai International; co-developed the deployment framework adopted as the Terminal 1 and 3 standard.
+- Cleared customs on four import lanes into Kampala; cut port-to-release time from 11 to 7 days.
+- Ran a freight carrier and built the quoting tool 50+ shippers used.
+- Led a two-year field research program across six Ugandan districts that produced a $696K to $1M launch plan.
+
+**Start here:** [Operations Portfolio](https://github.com/mukoozasimon-creator/ai-operations-portfolio), the receipts behind my CV, including the Virgo Cargo Quote Engine, Interview Rescue and the DXB loader workflow.
+
+[LinkedIn](https://www.linkedin.com/in/simonmukooza/) | mukoozasimon@gmail.com
