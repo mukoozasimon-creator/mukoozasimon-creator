@@ -1,5 +1,3 @@
-## Simon Mukooza
-
 **Operations Program Manager | Logistics and Supply Chain Operations** | Atlanta area
 
 I run operations programs other people can keep running, and I build the tools that run them, with a human check on every output.
